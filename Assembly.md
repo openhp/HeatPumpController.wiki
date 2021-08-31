@@ -12,10 +12,10 @@ SMD LEDs<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_r_nets.jpg" width="600"><br><br>
 Connectors<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_connectors.jpg" width="600"><br><br>
-Buzzer and 2KV capacitor<br>
-<img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_add1.jpg" width="600"><br><br>
 Blade connectors<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_blade_connectors.jpg" width="600"><br><br>
+Buzzer and 2KV capacitor<br>
+<img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_add1.jpg" width="600"><br><br>
 Arduino<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_40pins.jpg" width="600"><br><br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_arduino_1.jpg" width="600"><br><br>
