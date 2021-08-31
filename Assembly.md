@@ -20,7 +20,7 @@ Arduino<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_40pins.jpg" width="800"><br><br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_arduino_1.jpg" width="800"><br><br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_arduino_2.jpg" width="800"><br><br>
-Relays<br>
+Relays and 7805<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_relays.jpg" width="800"><br><br>
 Add solder to power lines<br>
 <img src="https://github.com/openhp/HeatPumpController/blob/main/docs/m_c_assembly_add_solder.jpg" width="800"><br><br>
